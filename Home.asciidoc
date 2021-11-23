@@ -1,0 +1,22 @@
+# Welcome to the VSDMiniSoC!
+
+VSDMiniSoc - RISC-V Core + PLL (8x Clock Multiplier) + DAC (10-Bit) + SRAM (4Kb)
+
+Let's Get started with Design of PLL and How to implement it with Open Source tools
+
+**PLL<Phase Locked Loop>**
+
+      > Purpose         : Sub-system to generate Noise free clock signal output mimicking the spectral characteristics of the input reference  
+                          clock. 
+      > Input           : Quartz Crystal 
+      > Output          : Modified Clock Signal maintaining the Phase the of input signal
+      > Building Blocks : Control System with Looped Feedback from On-Chip Oscillator 
+Image 
+      > Sub-Blocks
+                  >> Phase Detector
+                  >> Charge Pump
+                  >> Loop Filter
+                  >> Voltage Controller Oscillator
+                  >> Frequency Divider   
+
+ 
